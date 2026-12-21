@@ -11,7 +11,7 @@
 | Data access | 서랍 12개 + 본사(비공개) · 공개는 05 웹 책 · 프로필 |
 | Known failure modes | 불량 상위: 없음 |
 | Eval summary | 자동 합격 7/7 · 사람 OK 0/0 판정 |
-| Last evaluated | 2026-12-20 08:41 KST (run 50554805116) |
-| Budget | 이번 달 148/2000분 (7.4%) · 월말 예상 11.5% · 기기 0.0분(0원) |
-| Rollback | world-12-mirror 릴리스 mirror-20261220-084051 (최근 5개 보관) |
+| Last evaluated | 2026-12-21 09:04 KST (run 50698121645) |
+| Budget | 이번 달 156/2000분 (7.8%) · 월말 예상 11.5% · 기기 0.0분(0원) |
+| Rollback | world-12-mirror 릴리스 mirror-20261221-090412 (최근 5개 보관) |
 | Incident contact | 계정 주인 · 텔레그램 보고 |
